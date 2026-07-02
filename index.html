@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>คำนวณค่าขนส่ง</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+<h2>🚚 คำนวณค่าขนส่ง</h2>
+<input value="SiS คลังสินค้า พัฒนาชนบท3" readonly>
+<input id="destination" placeholder="กรอกปลายทาง">
+<button id="btn">คำนวณราคา</button>
+<div id="result" style="display:none">
+<p>ระยะทาง: <span id="distance"></span></p>
+<p>เวลา: <span id="duration"></span></p>
+<p>ราคา: <span id="price"></span></p>
+</div>
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
